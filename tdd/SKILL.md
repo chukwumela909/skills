@@ -31,7 +31,7 @@ This produces **crap tests**:
 ```
 WRONG (horizontal):
   RED:   test1, test2, test3, test4, test5
-  GREEN: impl1, impl2, impl3, impl4, impl5
+  GREEN: impl1, impl2, impl3, impl4, impl5one
 
 RIGHT (vertical):
   RED→GREEN: test1→impl1
